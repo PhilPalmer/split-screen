@@ -1,0 +1,4 @@
+# Minimum dependencies to run evals/aggregate.py.
+# methods/_base.py is stdlib-only.
+pandas>=2.0
+scikit-learn>=1.3
